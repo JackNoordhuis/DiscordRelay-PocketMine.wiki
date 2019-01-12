@@ -1,1 +1,1 @@
-### Home
+### [Home](https://github.com/JackNoordhuis/DiscordRelay-PocketMine/wiki)
